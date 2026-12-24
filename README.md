@@ -36,10 +36,12 @@ O Sudoku é um jogo formado em cima de uma matriz 9x9 com as seguintes regras:
 </ul> 
 
 ## Compilação
+
+Requer apenas Python 3, sem dependências.
 Para utilizar o projeto desenvolvido, basta compilar o arquivo .py no terminal.
 
 ```console
-python tag_p3_202033202.py
+python3 tag_p3_202033202.py
 ```
 
 ## Interface com Usuário
@@ -88,3 +90,10 @@ O checador de Sudoku também apenas recebe os dados do usuário célula por cél
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+---
+
+> **Sobre esta versão:** o projeto original foi feito sem IA. Em 24/12/2026, o repositório foi revitalizado com auxílio de IA (Claude). [Ver a versão original](https://github.com/ciriatico/Sudoku-Graph/tree/v1.0.0).
+>
+> O que a IA fez:
+> - Conferiu que o programa ainda roda (Python 3.12) e completou as instruções de execução. O código não mudou.
